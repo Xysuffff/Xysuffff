@@ -1,12 +1,12 @@
-- 👋 Hi, I’m @Xysuffff
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# Hi, I'm M Yusuf 👋
 
-<!---
-Xysuffff/Xysuffff is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Indie developer from Indonesia 🇮🇩
+
+I build AI agents, browser games, and crypto tools — mostly small, fast experiments shipped in public.
+
+- 🤖 AI agents & automation
+- 🎮 Web games (TypeScript / JavaScript)
+- ⛓️ Crypto & Solana experiments
+- 🛠️ Stack: TypeScript, Python, Go
+
+Currently shipping bounty entries and agent tooling. Most repos here are working experiments — stars and feedback welcome!
